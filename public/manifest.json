@@ -1,0 +1,9 @@
+{
+  "name": "Pavilion Fan OS",
+  "short_name": "Pavilion",
+  "description": "Ball-scoped fan engagement with tri-agent AI",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#059669"
+}
